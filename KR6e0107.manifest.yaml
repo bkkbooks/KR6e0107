@@ -1,0 +1,87 @@
+canonical_identifier: bkk:krp/KR6e0107/v1
+canonical_location: https://kanripo.org/bkk/KR6e0107/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 華嚴原人論解
+  identifiers:
+    alt_id:
+    - X58n1032
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X58/X58n1032.xml
+    old_id: X58n1032
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0107_000.yaml, hash: 'sha256:e43dd0719fc77066779fef58345cf6d220d6b803f6480a2c9a63e9aac2e4fd4f'}
+  - {seq: 1, filename: KR6e0107_001.yaml, hash: 'sha256:3aec078cc1c1243f5b704aadd545841df89e3bfcffcc162f27d67c8e90209da7'}
+  - {seq: 2, filename: KR6e0107_002.yaml, hash: 'sha256:62e8bc6471ebb311738d48f256ef7e2a8ecd13600d98697f923bc591af745f76'}
+  - {seq: 3, filename: KR6e0107_003.yaml, hash: 'sha256:1bd4de187509ba07c12c1ecce5a8f0ec8e7df83116c77df651a74fe75b1bb3ca'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0107_000.markers.yaml, hash: 'sha256:d5194e1fa4f7e3ebe7d97770c4dacf566964f91b078af2521e27afc8c71a248d'}
+  - {seq: 1, role: markers, filename: assets/KR6e0107_001.markers.yaml, hash: 'sha256:7d9c9d1ae7f7f1c565a9f3c3c90f80f3c1a5eacd33203fd03e5e7991749a508b'}
+  - {seq: 2, role: markers, filename: assets/KR6e0107_002.markers.yaml, hash: 'sha256:34f25a901cf4372d29f6f242497542afefcb49982dc9483cb5f4b3658934ec40'}
+  - {seq: 3, role: markers, filename: assets/KR6e0107_003.markers.yaml, hash: 'sha256:40e16f14ea39981ef716b3a0ad36d5f2fd722e31ee557e5eff50d76fdac4f4bb'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6e0107_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1032-A 華嚴原人論解序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0107_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 14756
+  label: 華嚴原人論解卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0107_X_001-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 華嚴原人論解
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6e0107_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 13782
+  label: 華嚴原人論解卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6e0107_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 18740
+  label: 華嚴原人論解卷下
+  type: juan
+  level: 1
+hash: sha256:745a3cb295544d7fbd7fa1679d116291f71180e0a7a166ea80cf6cd37bfcc230
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
