@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6e0107/v1
 canonical_location: https://kanripo.org/bkk/KR6e0107/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 華嚴原人論解
   identifiers:
@@ -21,15 +21,15 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6e0107_000.yaml, hash: 'sha256:ed2e12189855e40e9ade2089d774bb8986adb242e5f7703c372ecf06b93dbc7e'}
-  - {seq: 1, filename: KR6e0107_001.yaml, hash: 'sha256:d2cc591f108600a646caa9d06c04f7b75d9b9597c9e314b0227d2ccad81dad9d'}
-  - {seq: 2, filename: KR6e0107_002.yaml, hash: 'sha256:a88e8ba06fdc3337b78ff40c0a56198f646b52c483ac18a0073a890346f29b5f'}
-  - {seq: 3, filename: KR6e0107_003.yaml, hash: 'sha256:2bd0f018d5d15957040732401bc3e057df4c17859094638e15192a56e207014e'}
+  - {seq: 0, filename: KR6e0107_000.yaml, hash: 'sha256:80ea37fb5c7cc2433dde1ca2540e552e6ef482cab2522953d0a16e296bc57a9f'}
+  - {seq: 1, filename: KR6e0107_001.yaml, hash: 'sha256:2c9bfd5f6045e9f5ead62351de8d06a5e9b7df03c558d28b9b354e44ef5d93a2'}
+  - {seq: 2, filename: KR6e0107_002.yaml, hash: 'sha256:0254e19724b95f975754dab7f669f7ef3f7bde0e5609f7d3a1c2780e43aafa86'}
+  - {seq: 3, filename: KR6e0107_003.yaml, hash: 'sha256:dbe18ba36c4d9685db76b90e00860b9adf0b6d28339107914967167a7b306a7c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6e0107_000.markers.yaml, hash: 'sha256:92e11c1286ad1ba8d2b3eb717a6ec9b004cd8881641394ab244e4de5f82f1561'}
-  - {seq: 1, role: markers, filename: assets/KR6e0107_001.markers.yaml, hash: 'sha256:5dda2df37383f28547e4fb4ea5372807d0f1754400d2dc7800c107679d094e2f'}
-  - {seq: 2, role: markers, filename: assets/KR6e0107_002.markers.yaml, hash: 'sha256:21ff99a4ae5a2dd6db5f435383bba25d3a59d1e59b8e26edd1978877e55a59b3'}
-  - {seq: 3, role: markers, filename: assets/KR6e0107_003.markers.yaml, hash: 'sha256:d1e6ddbd54106f9c72247fee6287d859889c2736885f1db8e3e3d9201506d0ef'}
+  - {seq: 0, role: markers, filename: assets/KR6e0107_000.markers.yaml, hash: 'sha256:d4bb85b5c7b24cfa9037c297f09fdbeac0ac6ec3b98665c7947d05911d204efc'}
+  - {seq: 1, role: markers, filename: assets/KR6e0107_001.markers.yaml, hash: 'sha256:b00f72e95e05f42f50ece529591bc6632ceeb951d2796c079839b61bd1eb7091'}
+  - {seq: 2, role: markers, filename: assets/KR6e0107_002.markers.yaml, hash: 'sha256:0696588c6c653da87a70caa208e3c5cc54c3bcc224bd0cbd1eec8adf745db862'}
+  - {seq: 3, role: markers, filename: assets/KR6e0107_003.markers.yaml, hash: 'sha256:ac0ddea6480ea8460e84b4dbc002cbdf93fe50a54ceeaec8d254c898f900b033'}
 table_of_contents:
 - ref:
     seq: 0
@@ -81,4 +81,7 @@ table_of_contents:
   label: 華嚴原人論解卷下
   type: juan
   level: 1
-hash: sha256:8197614f76de404f305bdd54050c269f56e32694a451ee4b55812411b469a6a0
+hash: sha256:aeaefe57c0f90481120ef58f6c880850daff6840153275dfcbfc44697388e03c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
