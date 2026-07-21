@@ -21,12 +21,12 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6e0107_000.yaml, hash: 'sha256:80ea37fb5c7cc2433dde1ca2540e552e6ef482cab2522953d0a16e296bc57a9f'}
+  - {seq: 0, filename: KR6e0107_000.yaml, hash: 'sha256:83bdf1c99bd7baf59f5d271a13ef5e97f2fc7499c27bf42f8eb24b88b441dff0'}
   - {seq: 1, filename: KR6e0107_001.yaml, hash: 'sha256:2c9bfd5f6045e9f5ead62351de8d06a5e9b7df03c558d28b9b354e44ef5d93a2'}
   - {seq: 2, filename: KR6e0107_002.yaml, hash: 'sha256:0254e19724b95f975754dab7f669f7ef3f7bde0e5609f7d3a1c2780e43aafa86'}
   - {seq: 3, filename: KR6e0107_003.yaml, hash: 'sha256:dbe18ba36c4d9685db76b90e00860b9adf0b6d28339107914967167a7b306a7c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6e0107_000.markers.yaml, hash: 'sha256:d4bb85b5c7b24cfa9037c297f09fdbeac0ac6ec3b98665c7947d05911d204efc'}
+  - {seq: 0, role: markers, filename: assets/KR6e0107_000.markers.yaml, hash: 'sha256:84c3bc79cd3bbc3ebb025436f6511b8e31abbba5d54ade94437db789bdc740d8'}
   - {seq: 1, role: markers, filename: assets/KR6e0107_001.markers.yaml, hash: 'sha256:b00f72e95e05f42f50ece529591bc6632ceeb951d2796c079839b61bd1eb7091'}
   - {seq: 2, role: markers, filename: assets/KR6e0107_002.markers.yaml, hash: 'sha256:0696588c6c653da87a70caa208e3c5cc54c3bcc224bd0cbd1eec8adf745db862'}
   - {seq: 3, role: markers, filename: assets/KR6e0107_003.markers.yaml, hash: 'sha256:ac0ddea6480ea8460e84b4dbc002cbdf93fe50a54ceeaec8d254c898f900b033'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6e0107_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1032-A 華嚴原人論解序
@@ -81,7 +81,7 @@ table_of_contents:
   label: 華嚴原人論解卷下
   type: juan
   level: 1
-hash: sha256:aeaefe57c0f90481120ef58f6c880850daff6840153275dfcbfc44697388e03c
+hash: sha256:f46c3aae7f87b10af65a0fbb7f786a261753a24a2e646d001c7de78095de0833
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
